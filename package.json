@@ -1,0 +1,29 @@
+{
+  "name": "pirangueiro",
+  "version": "1.0.0",
+  "description": "Aplicativo de Finanças para gerenciar o e organizar o dinhero de maneira coerente",
+  "homepage": "https://github.com/SrPedro29/Pirangueiro#readme",
+  "bugs": {
+    "url": "https://github.com/SrPedro29/Pirangueiro/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SrPedro29/Pirangueiro.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "lint:check": "prettier --check .",
+    "lint:fix": "prettier --write ."
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
